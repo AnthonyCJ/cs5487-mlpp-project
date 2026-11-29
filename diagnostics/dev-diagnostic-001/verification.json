@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "started_utc": "2026-11-18T08:53:47.626016+00:00",
+  "finished_utc": "2026-11-18T08:53:48.678185+00:00",
+  "no_fit_performed": true,
+  "design_version": "1.0",
+  "rules": "topic-selection v1.7 (substantive rules v1.6)",
+  "checks": [
+    "source/design/pilot identity",
+    "historical exclusion and family isolation",
+    "fixed membership/nesting/label proportions",
+    "independent raw training token DF and IDF calculation",
+    "feature cache hashes/shapes/norms",
+    "prediction membership/truth/scores/finite direction",
+    "independent counts and metrics recomputation",
+    "B selection and P threshold",
+    "attempt and wall-clock limits",
+    "immutable initial ledger to final exposure linkage"
+  ],
+  "valid_runs": 21,
+  "prediction_rows": 45480,
+  "actual_classifier_fits": 21,
+  "classifier_budget_count": 22,
+  "feature_fit_attempts": 6,
+  "warnings_in_valid_runs": 0,
+  "cases": 5,
+  "candidate_test_predictions": 0,
+  "window_seconds_through_verification": 527.678185,
+  "artifacts": {
+    "samples.csv": "f7157c0df48ec7001f078b00a2f49b2af349489662bf868aba5868e2e0b1b76f",
+    "samples-initial.csv": "8defd8521c1f448167db5180cbe0ec70b972d6c959590870eb7d28ac59cc82aa",
+    "membership.csv": "3741660763891d5a333785c7d5f170c30c80247511829dfe2b8158a3327a4e72",
+    "summary.csv": "893f1625abf174013a795398075f827c30ad8657ab8841cc8fa12148d0e8f6c4",
+    "repeats.csv": "28c676ed01d01490c1e1cefb8690ee9cca3c507af80bf4151e57fdcd33e8826c",
+    "predictions.csv": "db3cf3ac0532133088748565536b4ca5c588f864c2af88a2aabbe056c4fc410c",
+    "analysis.json": "fe55368e4ec446618bb713186b39faf864234a42ba38a1b1d37771ef979d9945",
+    "cases.csv": "e54b3f2992c2243dc9720cab03cb456ce66dd3d6d6e6f337d26e1f949ce8d2b3",
+    "majority-baseline.csv": "4a3a02d474036d237670ee1a3a405cedc3c6aeac10242ab06dcd73bc4f938fb6"
+  }
+}

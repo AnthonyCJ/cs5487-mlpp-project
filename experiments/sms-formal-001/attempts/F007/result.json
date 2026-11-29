@@ -1,0 +1,30 @@
+{
+  "status": "succeeded",
+  "category": "",
+  "exception": "",
+  "value": {
+    "attempt_id": "F007",
+    "seed": 20261122,
+    "size": 160,
+    "training_sha256": "c240d62aa185c039e9be3033141f68ec4982d68fb10c7dfa4f3a5ff317bb3be8",
+    "training_data_sha256": "82293f06f0b4ebc3b7fcad5a176fba56c7c90fb71eb34b61d5c62d6f1bf7277a",
+    "analyzer_sha256": "12ed4d489fa1c4a9a7c47bae6de7a66d82cbd5b45df7c1dd4df297d85838ec00",
+    "versions_sha256": "2f69b1f7737e9f381c4e72e57c7bcd86b705c2cca41831f0b4b1a18315c42cc6",
+    "vocabulary_sha256": "368ab5c27d746d37debea599605ced329c9066b45cc3435317de7f4c8dd88349",
+    "idf_sha256": "bca584cc0112ebfed80f50da5554a58ec062d21dfeedd940155a64c5b20e93b0",
+    "feature_id": "s20261122-n160-F007-10fc474abb0915b2",
+    "feature_cache_key_sha256": "10fc474abb0915b25e4980260e2314a0627b075708f11c8d3b3488c5edf3f354",
+    "vectorizer_path": "features/F007/vectorizer.joblib",
+    "vectorizer_sha256": "9c100600e76241f546d31a16696988880c3d54a3908255ab07356474ee232ef1",
+    "metadata_path": "features/F007/metadata.json",
+    "metadata_sha256": "ad39485067440cc44885612b371ea7f8872c6171dbc3f2a20e622c87d4ca7a1d",
+    "train_matrix_path": "features/F007/train.npz",
+    "train_matrix_sha256": "5097fabe4a6acbb4be540754cb06d01967d41c47b84f4bc9aff52dcdc294ac32",
+    "e_matrix_path": "features/F007/E.npz",
+    "e_matrix_sha256": "da04b65e668fcf78f712dcf59aedee8c2f1174e17984aa7cd06bd712331d39bc"
+  },
+  "attempt_id": "F007",
+  "run_id": "s20261122-n160-TFIDF",
+  "finished_utc": "2026-11-27T03:09:43.040169+00:00",
+  "elapsed_monotonic_seconds": 0.09399999980814755
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "pilot",
+  "edition": "research-1",
+  "hash_algorithm": "sha256",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 5700,
+      "sha256": "ed16c08e7cbc3615a6bc1b93327773242bdec523722edb8ad4c7fefcabca9e06"
+    },
+    {
+      "path": "metrics.json",
+      "bytes": 1955,
+      "sha256": "188cc81a9da95456c0649f8e4984ec15c74c9c39f01dd0d9900df28bd1b44da4"
+    },
+    {
+      "path": "predictions.csv",
+      "bytes": 6700,
+      "sha256": "4990920f82cdb126e6b2e923d2e984741790b6e861ad38a4b17595304d248815"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4349,
+      "sha256": "e421f04edad9bb5e75b1c2e3127b4ffeb616db795ded224dccb199b99143b096"
+    },
+    {
+      "path": "run-record.json",
+      "bytes": 19190,
+      "sha256": "09e42951d1408dff178ed732ee78ecf57e6e1e0ab41293fafe3163b4e5d7879e"
+    },
+    {
+      "path": "samples.csv",
+      "bytes": 1374223,
+      "sha256": "de3135eeae01e2e9f94958d9b19b1a315106a332e011c556bad81f4baeec50a9"
+    },
+    {
+      "path": "web-exposure-map.csv",
+      "bytes": 3744,
+      "sha256": "16ea2f38e7df66d265e5e17f19ab100ce1076b1105559e8637bd0207d3ee1009"
+    }
+  ]
+}

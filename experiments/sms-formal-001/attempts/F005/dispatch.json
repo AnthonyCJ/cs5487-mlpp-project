@@ -1,0 +1,18 @@
+{
+  "run_id": "s20261121-n800-TFIDF",
+  "kind": "feature",
+  "seed": 20261121,
+  "size": 800,
+  "method": "TFIDF",
+  "param": "",
+  "priority": "",
+  "feature_id": "",
+  "max_iter": null,
+  "attempt_id": "F005",
+  "sequence": 41,
+  "purpose": "initial",
+  "retry_of": "",
+  "dispatched_utc": "2026-11-27T03:09:39.261321+00:00",
+  "deadline_utc": "2026-11-27T03:11:39.261321+00:00",
+  "input_state_sha256": "f52729f5e8aff862923087d32a0c613d16d41dde9a12a129b67be583f537c227"
+}

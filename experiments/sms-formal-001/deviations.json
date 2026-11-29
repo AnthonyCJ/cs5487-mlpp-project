@@ -1,0 +1,23 @@
+{
+  "experiment": "sms-formal-001",
+  "version": "1.0",
+  "design_version": "1.2.2",
+  "scientific_protocol_deviations": [],
+  "incomplete_grid_cells": [],
+  "missing_reference_pairs": [],
+  "invalidated_claims": [],
+  "scope_reduction": false,
+  "raw_sources_modified": false,
+  "r_exposure": {
+    "status": "exposed",
+    "evaluation_count": 1,
+    "read_write_recoveries": 0,
+    "first_open_utc": "2026-11-27T03:10:28.584259+00:00",
+    "predictions_verified_utc": "2026-11-27T03:10:30.795008+00:00",
+    "locked_representatives": 1006,
+    "models": 36,
+    "baseline": 1,
+    "access": "1006 unique joint raw reads plus 5 later preselected text-only case reads; no R transform or model call during verification."
+  },
+  "metadata_edition": "research-1"
+}

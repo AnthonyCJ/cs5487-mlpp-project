@@ -1,0 +1,7 @@
+{"utc": "2026-11-27T03:09:39.763634+00:00", "event": "worker_started"}
+{"utc": "2026-11-27T03:09:39.766639+00:00", "event": "feature_cache_read"}
+{"utc": "2026-11-27T03:09:39.798209+00:00", "event": "fit_entered", "max_iter": null}
+{"utc": "2026-11-27T03:09:39.803225+00:00", "event": "fit_outcome", "fit_entered": true, "fit_completed": true, "convergence_status": "not_applicable", "iterations": [], "warnings": [], "max_iter": null}
+{"utc": "2026-11-27T03:09:39.804224+00:00", "event": "default_predictions"}
+{"utc": "2026-11-27T03:09:39.809728+00:00", "event": "model_save"}
+{"utc": "2026-11-27T03:09:39.828268+00:00", "event": "E_serialized_replay"}

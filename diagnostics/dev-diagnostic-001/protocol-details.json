@@ -1,0 +1,51 @@
+{
+  "purpose": "Explicit index of fixed settings already present in the design and executed source; not a new protocol",
+  "design_version": "1.0",
+  "design_sha256": "aab2897b61a56917b206134dca711b40a1f7610eeda47e181f6d814d6d1df833",
+  "config_sha256": "42cf4aeaa7fde9867710df7644f7c5d0243eb52b7b56aae707edc43b723e0e7f",
+  "source_of_sampling_values": "diagnostic.py audit(), frozen before first fit; audit.json records implementation",
+  "test_candidate_seed_groups": 1000,
+  "test_candidate_random_state": 20261118,
+  "test_expand_family": true,
+  "development_eval_groups": 600,
+  "development_eval_random_state": 20261119,
+  "selection_api": "sklearn.model_selection.train_test_split: test_size=n, stratify=labels; candidates sorted by original line",
+  "minimum_labels": {
+    "R": {
+      "ham": 800,
+      "spam": 100
+    },
+    "E": {
+      "ham": 480,
+      "spam": 60
+    },
+    "T": {
+      "ham": 1750,
+      "spam": 250
+    }
+  },
+  "training_sizes": [
+    160,
+    800,
+    2000
+  ],
+  "training_ratio_ham_spam": "7:1",
+  "nested_training_seed": 42,
+  "repetition_training_seeds": [
+    43,
+    44
+  ],
+  "solver_seed": 42,
+  "score_positive_label": "spam",
+  "b_tie_tolerance": 1e-12,
+  "p_median_recall_trigger_below": 0.6,
+  "per_failed_point_max_retry": 1,
+  "convergence_retry_max_iter": {
+    "LR": 5000,
+    "SVM": 20000
+  },
+  "numerical_tol": 0.0001,
+  "baseline": "always ham; no fit",
+  "wilson_z": 1.95996398454,
+  "case_max": 5
+}

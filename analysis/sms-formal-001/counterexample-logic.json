@@ -1,0 +1,11 @@
+{
+  "kind": "arithmetic_example_only",
+  "source": "研究依据 v1.13 §6.4.2 的预定计数例",
+  "question": "在一个真值类别内，错误净变化为零是否能推出逐条标签相同？",
+  "corrected_errors": 3,
+  "introduced_errors": 3,
+  "net_error_change": 0,
+  "changed_labels": 6,
+  "condition": "两方向对应互斥的样本集合。",
+  "scope": "这是计数逻辑示例。没有实验、运行、短信身份或模型预测。实际配对及方法对照另见实测表。"
+}

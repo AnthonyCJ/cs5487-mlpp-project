@@ -1,0 +1,525 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="676.8pt" height="392.4pt" viewBox="0 0 676.8 392.4" version="1.1" role="img" aria-labelledby="chart-title chart-description">
+ <title id="chart-title">Spam filtering errors by training size</title><desc id="chart-description">Error rates on the same 876 ham and 130 spam representatives at nested training sizes 160, 800 and 2000 for naive Bayes, logistic regression and linear SVM. Markers show means across three training draws and whiskers span their minimum and maximum. Each panel has its own percentage scale. One all-ham baseline is shown at zero percent false positives and one hundred percent false negatives.</desc><defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 392.4  L 676.8 392.4  L 676.8 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 71.064 282.9204  L 309.9744 282.9204  L 309.9744 131.0616  L 71.064 131.0616  z " style="fill: #ffffff" />
+   </g>
+   <g id="fpr-grid-0">
+    <path d="M 71.064 282.9204  L 309.9744 282.9204  " clip-path="url(#pc608bd3775)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fpr-grid-1">
+    <path d="M 71.064 244.9557  L 309.9744 244.9557  " clip-path="url(#pc608bd3775)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fpr-grid-2">
+    <path d="M 71.064 206.991  L 309.9744 206.991  " clip-path="url(#pc608bd3775)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fpr-grid-3">
+    <path d="M 71.064 169.0263  L 309.9744 169.0263  " clip-path="url(#pc608bd3775)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fpr-grid-4">
+    <path d="M 71.064 131.0616  L 309.9744 131.0616  " clip-path="url(#pc608bd3775)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fpr-all-ham">
+    <path d="M 71.064 282.9204  L 309.9744 282.9204  " style="fill: none; stroke-dasharray: 3.255,3.72; stroke-dashoffset: 0; stroke: #5b626b; stroke-width: 1.55" />
+   </g>
+   <g id="axis-1">
+    <g id="xtick_1">
+     <g id="line2d_1" />
+     <g id="text_1">
+      <text style="fill: #222831; text-anchor: middle" x="100.70326" y="296.221369" transform="rotate(-0 100.70326 296.221369)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">160</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2" />
+     <g id="text_2">
+      <text style="fill: #222831; text-anchor: middle" x="190.5192" y="296.221369" transform="rotate(-0 190.5192 296.221369)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">800</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3" />
+     <g id="text_3">
+      <text style="fill: #222831; text-anchor: middle" x="280.33514" y="296.221369" transform="rotate(-0 280.33514 296.221369)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">2000</text>
+     </g>
+    </g>
+   </g>
+   <g id="axis-2">
+    <g id="ytick_1">
+     <g id="line2d_4" />
+     <g id="text_4">
+      <text style="fill: #222831; text-anchor: end" x="65.064" y="286.570884" transform="rotate(-0 65.064 286.570884)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5" />
+     <g id="text_5">
+      <text style="fill: #222831; text-anchor: end" x="65.064" y="248.606184" transform="rotate(-0 65.064 248.606184)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">0.5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6" />
+     <g id="text_6">
+      <text style="fill: #222831; text-anchor: end" x="65.064" y="210.641484" transform="rotate(-0 65.064 210.641484)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">1</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_7" />
+     <g id="text_7">
+      <text style="fill: #222831; text-anchor: end" x="65.064" y="172.676784" transform="rotate(-0 65.064 172.676784)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">1.5</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_8" />
+     <g id="text_8">
+      <text style="fill: #222831; text-anchor: end" x="65.064" y="134.712084" transform="rotate(-0 65.064 134.712084)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">2</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="fill: #222831; text-anchor: middle" x="41.760266" y="206.991" transform="rotate(-90 41.760266 206.991)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.1" font-weight="400">Actual ham blocked (%)</text>
+    </g>
+   </g>
+   <g id="fpr-NB-trend">
+    <path d="M 92.619826 207.799989  L 182.435765 248.249441  L 272.251705 271.363414  " clip-path="url(#pc608bd3775)" style="fill: none; stroke: #006eab; stroke-width: 1.75; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-trend">
+    <path d="M 100.70326 280.031153  L 190.5192 274.25266  L 280.33514 274.25266  " clip-path="url(#pc608bd3775)" style="fill: none; stroke-dasharray: 8.75,4.375; stroke-dashoffset: 0; stroke: #00785c; stroke-width: 1.75" />
+   </g>
+   <g id="fpr-SVM-trend">
+    <path d="M 108.786695 262.695674  L 198.602635 265.584921  L 288.418574 274.25266  " clip-path="url(#pc608bd3775)" style="fill: none; stroke-dasharray: 8.75,3.15,1.925,3.15; stroke-dashoffset: 0; stroke: #ac4e13; stroke-width: 1.75" />
+   </g>
+   <g id="patch_3">
+    <path d="M 71.064 282.9204  L 71.064 131.0616  " style="fill: none; stroke: #dde2e5; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-160-range">
+    <path d="M 92.619826 248.249441  L 92.619826 152.904304  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-160-low">
+    <path d="M 90.015163 248.249441  L 95.224488 248.249441  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-160-high">
+    <path d="M 90.015163 152.904304  L 95.224488 152.904304  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-800-range">
+    <path d="M 182.435765 274.25266  L 182.435765 230.913962  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-800-low">
+    <path d="M 179.831103 274.25266  L 185.040428 274.25266  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-800-high">
+    <path d="M 179.831103 230.913962  L 185.040428 230.913962  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-2000-range">
+    <path d="M 272.251705 282.9204  L 272.251705 256.917181  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-2000-low">
+    <path d="M 269.647043 282.9204  L 274.856368 282.9204  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-NB-2000-high">
+    <path d="M 269.647043 256.917181  L 274.856368 256.917181  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-160-range">
+    <path d="M 100.70326 282.9204  L 100.70326 274.25266  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-160-low">
+    <path d="M 98.098598 282.9204  L 103.307922 282.9204  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-160-high">
+    <path d="M 98.098598 274.25266  L 103.307922 274.25266  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-800-range">
+    <path d="M 190.5192 282.9204  L 190.5192 256.917181  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-800-low">
+    <path d="M 187.914538 282.9204  L 193.123862 282.9204  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-800-high">
+    <path d="M 187.914538 256.917181  L 193.123862 256.917181  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-2000-range">
+    <path d="M 280.33514 282.9204  L 280.33514 265.584921  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-2000-low">
+    <path d="M 277.730478 282.9204  L 282.939802 282.9204  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-LR-2000-high">
+    <path d="M 277.730478 265.584921  L 282.939802 265.584921  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-160-range">
+    <path d="M 108.786695 265.584921  L 108.786695 256.917181  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-160-low">
+    <path d="M 106.182032 265.584921  L 111.391357 265.584921  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-160-high">
+    <path d="M 106.182032 256.917181  L 111.391357 256.917181  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-800-range">
+    <path d="M 198.602635 274.25266  L 198.602635 256.917181  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-800-low">
+    <path d="M 195.997972 274.25266  L 201.207297 274.25266  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-800-high">
+    <path d="M 195.997972 256.917181  L 201.207297 256.917181  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-2000-range">
+    <path d="M 288.418574 282.9204  L 288.418574 265.584921  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-2000-low">
+    <path d="M 285.813912 282.9204  L 291.023237 282.9204  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fpr-SVM-2000-high">
+    <path d="M 285.813912 265.584921  L 291.023237 265.584921  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="text_10">
+    <text style="fill: #222831; text-anchor: start" x="71.064" y="121.0616" transform="rotate(-0 71.064 121.0616)" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700">A    False positive rate (FPR)</text>
+   </g>
+   <g id="fpr-NB-160-mean">
+    <defs>
+     <path id="m5d84054c31" d="M 0 3.3  C 0.87517 3.3 1.714614 2.952291 2.333452 2.333452  C 2.952291 1.714614 3.3 0.87517 3.3 0  C 3.3 -0.87517 2.952291 -1.714614 2.333452 -2.333452  C 1.714614 -2.952291 0.87517 -3.3 0 -3.3  C -0.87517 -3.3 -1.714614 -2.952291 -2.333452 -2.333452  C -2.952291 -1.714614 -3.3 -0.87517 -3.3 0  C -3.3 0.87517 -2.952291 1.714614 -2.333452 2.333452  C -1.714614 2.952291 -0.87517 3.3 0 3.3  z " style="stroke: #ffffff; stroke-width: 0.85" />
+    </defs>
+    <g>
+     <use xlink:href="#m5d84054c31" x="92.619826" y="207.799989" style="fill: #006eab; stroke: #ffffff; stroke-width: 0.85" />
+    </g>
+   </g>
+   <g id="fpr-NB-800-mean">
+    <g>
+     <use xlink:href="#m5d84054c31" x="182.435765" y="248.249441" style="fill: #006eab; stroke: #ffffff; stroke-width: 0.85" />
+    </g>
+   </g>
+   <g id="fpr-NB-2000-mean">
+    <g>
+     <use xlink:href="#m5d84054c31" x="272.251705" y="271.363414" style="fill: #006eab; stroke: #ffffff; stroke-width: 0.85" />
+    </g>
+   </g>
+   <g id="fpr-LR-160-mean">
+    <defs>
+     <path id="mb5abdaac9e" d="M -3.3 3.3  L 3.3 3.3  L 3.3 -3.3  L -3.3 -3.3  z " style="stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </defs>
+    <g>
+     <use xlink:href="#mb5abdaac9e" x="100.70326" y="280.031153" style="fill: #00785c; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fpr-LR-800-mean">
+    <g>
+     <use xlink:href="#mb5abdaac9e" x="190.5192" y="274.25266" style="fill: #00785c; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fpr-LR-2000-mean">
+    <g>
+     <use xlink:href="#mb5abdaac9e" x="280.33514" y="274.25266" style="fill: #00785c; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fpr-SVM-160-mean">
+    <defs>
+     <path id="m2d1436b383" d="M 0 -3.3  L -3.3 3.3  L 3.3 3.3  z " style="stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </defs>
+    <g>
+     <use xlink:href="#m2d1436b383" x="108.786695" y="262.695674" style="fill: #ac4e13; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fpr-SVM-800-mean">
+    <g>
+     <use xlink:href="#m2d1436b383" x="198.602635" y="265.584921" style="fill: #ac4e13; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fpr-SVM-2000-mean">
+    <g>
+     <use xlink:href="#m2d1436b383" x="288.418574" y="274.25266" style="fill: #ac4e13; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 395.928 282.9204  L 634.8384 282.9204  L 634.8384 131.0616  L 395.928 131.0616  z " style="fill: #ffffff" />
+   </g>
+   <g id="fnr-grid-0">
+    <path d="M 395.928 282.9204  L 634.8384 282.9204  " clip-path="url(#p69428ca1af)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fnr-grid-1">
+    <path d="M 395.928 244.9557  L 634.8384 244.9557  " clip-path="url(#p69428ca1af)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fnr-grid-2">
+    <path d="M 395.928 206.991  L 634.8384 206.991  " clip-path="url(#p69428ca1af)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fnr-grid-3">
+    <path d="M 395.928 169.0263  L 634.8384 169.0263  " clip-path="url(#p69428ca1af)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fnr-grid-4">
+    <path d="M 395.928 131.0616  L 634.8384 131.0616  " clip-path="url(#p69428ca1af)" style="fill: none; stroke: #dde2e5; stroke-width: 0.82; stroke-linecap: square" />
+   </g>
+   <g id="fnr-all-ham">
+    <path d="M 395.928 131.0616  L 634.8384 131.0616  " style="fill: none; stroke-dasharray: 3.255,3.72; stroke-dashoffset: 0; stroke: #5b626b; stroke-width: 1.55" />
+   </g>
+   <g id="axis-3">
+    <g id="xtick_4">
+     <g id="line2d_9" />
+     <g id="text_11">
+      <text style="fill: #222831; text-anchor: middle" x="425.56726" y="296.221369" transform="rotate(-0 425.56726 296.221369)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">160</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_10" />
+     <g id="text_12">
+      <text style="fill: #222831; text-anchor: middle" x="515.3832" y="296.221369" transform="rotate(-0 515.3832 296.221369)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">800</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11" />
+     <g id="text_13">
+      <text style="fill: #222831; text-anchor: middle" x="605.19914" y="296.221369" transform="rotate(-0 605.19914 296.221369)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">2000</text>
+     </g>
+    </g>
+   </g>
+   <g id="axis-4">
+    <g id="ytick_6">
+     <g id="line2d_12" />
+     <g id="text_14">
+      <text style="fill: #222831; text-anchor: end" x="389.928" y="286.570884" transform="rotate(-0 389.928 286.570884)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">0</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_13" />
+     <g id="text_15">
+      <text style="fill: #222831; text-anchor: end" x="389.928" y="248.606184" transform="rotate(-0 389.928 248.606184)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">25</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_14" />
+     <g id="text_16">
+      <text style="fill: #222831; text-anchor: end" x="389.928" y="210.641484" transform="rotate(-0 389.928 210.641484)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">50</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_15" />
+     <g id="text_17">
+      <text style="fill: #222831; text-anchor: end" x="389.928" y="172.676784" transform="rotate(-0 389.928 172.676784)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">75</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_16" />
+     <g id="text_18">
+      <text style="fill: #222831; text-anchor: end" x="389.928" y="134.712084" transform="rotate(-0 389.928 134.712084)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400">100</text>
+     </g>
+    </g>
+    <g id="text_19">
+     <text style="fill: #222831; text-anchor: middle" x="363.785797" y="206.991" transform="rotate(-90 363.785797 206.991)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.1" font-weight="400">Actual spam missed (%)</text>
+    </g>
+   </g>
+   <g id="fnr-NB-trend">
+    <path d="M 417.483826 241.645957  L 507.299765 258.389363  L 597.115705 262.283178  " clip-path="url(#p69428ca1af)" style="fill: none; stroke: #006eab; stroke-width: 1.75; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-trend">
+    <path d="M 425.56726 164.937794  L 515.3832 247.876062  L 605.19914 263.451323  " clip-path="url(#p69428ca1af)" style="fill: none; stroke-dasharray: 8.75,4.375; stroke-dashoffset: 0; stroke: #00785c; stroke-width: 1.75" />
+   </g>
+   <g id="fnr-SVM-trend">
+    <path d="M 433.650695 221.787498  L 523.466635 258.778745  L 613.282574 267.73452  " clip-path="url(#p69428ca1af)" style="fill: none; stroke-dasharray: 8.75,3.15,1.925,3.15; stroke-dashoffset: 0; stroke: #ac4e13; stroke-width: 1.75" />
+   </g>
+   <g id="patch_5">
+    <path d="M 395.928 282.9204  L 395.928 131.0616  " style="fill: none; stroke: #dde2e5; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-160-range">
+    <path d="M 417.483826 244.371628  L 417.483826 238.530905  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-160-low">
+    <path d="M 414.879163 244.371628  L 420.088488 244.371628  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-160-high">
+    <path d="M 414.879163 238.530905  L 420.088488 238.530905  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-800-range">
+    <path d="M 507.299765 260.725652  L 507.299765 254.884929  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-800-low">
+    <path d="M 504.695103 260.725652  L 509.904428 260.725652  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-800-high">
+    <path d="M 504.695103 254.884929  L 509.904428 254.884929  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-2000-range">
+    <path d="M 597.115705 266.566375  L 597.115705 258.389363  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-2000-low">
+    <path d="M 594.511043 266.566375  L 599.720368 266.566375  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-NB-2000-high">
+    <path d="M 594.511043 258.389363  L 599.720368 258.389363  " style="fill: none; stroke: #006eab; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-160-range">
+    <path d="M 425.56726 169.610372  L 425.56726 159.097071  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-160-low">
+    <path d="M 422.962598 169.610372  L 428.171922 169.610372  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-160-high">
+    <path d="M 422.962598 159.097071  L 428.171922 159.097071  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-800-range">
+    <path d="M 515.3832 251.380495  L 515.3832 245.539772  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-800-low">
+    <path d="M 512.778538 251.380495  L 517.987862 251.380495  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-800-high">
+    <path d="M 512.778538 245.539772  L 517.987862 245.539772  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-2000-range">
+    <path d="M 605.19914 266.566375  L 605.19914 258.389363  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-2000-low">
+    <path d="M 602.594478 266.566375  L 607.803802 266.566375  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-LR-2000-high">
+    <path d="M 602.594478 258.389363  L 607.803802 258.389363  " style="fill: none; stroke: #00785c; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-160-range">
+    <path d="M 433.650695 228.017603  L 433.650695 216.336157  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-160-low">
+    <path d="M 431.046032 228.017603  L 436.255357 228.017603  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-160-high">
+    <path d="M 431.046032 216.336157  L 436.255357 216.336157  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-800-range">
+    <path d="M 523.466635 267.73452  L 523.466635 251.380495  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-800-low">
+    <path d="M 520.861972 267.73452  L 526.071297 267.73452  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-800-high">
+    <path d="M 520.861972 251.380495  L 526.071297 251.380495  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-2000-range">
+    <path d="M 613.282574 270.070809  L 613.282574 264.230086  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-2000-low">
+    <path d="M 610.677912 270.070809  L 615.887237 270.070809  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="fnr-SVM-2000-high">
+    <path d="M 610.677912 264.230086  L 615.887237 264.230086  " style="fill: none; stroke: #ac4e13; stroke-width: 1.45; stroke-linecap: square" />
+   </g>
+   <g id="text_20">
+    <text style="fill: #222831; text-anchor: start" x="395.928" y="121.0616" transform="rotate(-0 395.928 121.0616)" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="700">B    False negative rate (FNR)</text>
+   </g>
+   <g id="fnr-NB-160-mean">
+    <g>
+     <use xlink:href="#m5d84054c31" x="417.483826" y="241.645957" style="fill: #006eab; stroke: #ffffff; stroke-width: 0.85" />
+    </g>
+   </g>
+   <g id="fnr-NB-800-mean">
+    <g>
+     <use xlink:href="#m5d84054c31" x="507.299765" y="258.389363" style="fill: #006eab; stroke: #ffffff; stroke-width: 0.85" />
+    </g>
+   </g>
+   <g id="fnr-NB-2000-mean">
+    <g>
+     <use xlink:href="#m5d84054c31" x="597.115705" y="262.283178" style="fill: #006eab; stroke: #ffffff; stroke-width: 0.85" />
+    </g>
+   </g>
+   <g id="fnr-LR-160-mean">
+    <g>
+     <use xlink:href="#mb5abdaac9e" x="425.56726" y="164.937794" style="fill: #00785c; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fnr-LR-800-mean">
+    <g>
+     <use xlink:href="#mb5abdaac9e" x="515.3832" y="247.876062" style="fill: #00785c; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fnr-LR-2000-mean">
+    <g>
+     <use xlink:href="#mb5abdaac9e" x="605.19914" y="263.451323" style="fill: #00785c; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fnr-SVM-160-mean">
+    <g>
+     <use xlink:href="#m2d1436b383" x="433.650695" y="221.787498" style="fill: #ac4e13; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fnr-SVM-800-mean">
+    <g>
+     <use xlink:href="#m2d1436b383" x="523.466635" y="258.778745" style="fill: #ac4e13; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="fnr-SVM-2000-mean">
+    <g>
+     <use xlink:href="#m2d1436b383" x="613.282574" y="267.73452" style="fill: #ac4e13; stroke: #ffffff; stroke-width: 0.85; stroke-linejoin: miter" />
+    </g>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="fill: #222831; text-anchor: start" x="54.144" y="28.2528" transform="rotate(-0 54.144 28.2528)" font-family="Arial, Liberation Sans, sans-serif" font-size="19.5" font-weight="700">Spam filtering errors by training size</text>
+  </g>
+  <g id="text_22">
+   <text style="fill: #222831; text-anchor: start" x="54.144" y="52.1892" transform="rotate(-0 54.144 52.1892)" font-family="Arial, Liberation Sans, sans-serif" font-size="11.1" font-weight="400">Each training size used the same 600 development messages for model selection.</text>
+  </g>
+  <g id="text_23">
+   <text style="fill: #222831; text-anchor: middle" x="351.936" y="324.1224" transform="rotate(-0 351.936 324.1224)" font-family="Arial, Liberation Sans, sans-serif" font-size="11.1" font-weight="400">Training messages (nested within each draw)</text>
+  </g>
+  <g id="text_24">
+   <text style="fill: #222831; text-anchor: start" x="54.144" y="355.122" transform="rotate(-0 54.144 355.122)" font-family="Arial, Liberation Sans, sans-serif" font-size="10.3" font-weight="400">Points are three-draw means. Whiskers span the observed minimum and maximum.</text>
+  </g>
+  <g id="text_25">
+   <text style="fill: #222831; text-anchor: start" x="54.144" y="375.5268" transform="rotate(-0 54.144 375.5268)" font-family="Arial, Liberation Sans, sans-serif" font-size="9.9" font-weight="400">Training draws overlap. All models were evaluated on the same 876 ham and 130 spam. Symbols are offset by method.</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_17">
+    <path d="M 55.9936 81.126475  L 66.9061 81.126475  L 77.8186 81.126475  " style="fill: none; stroke: #006eab; stroke-width: 1.7; stroke-linecap: square" />
+    <defs>
+     <path id="mba266959ef" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " style="stroke: #ffffff; stroke-width: 0.7" />
+    </defs>
+    <g>
+     <use xlink:href="#mba266959ef" x="66.9061" y="81.126475" style="fill: #006eab; stroke: #ffffff; stroke-width: 0.7" />
+    </g>
+   </g>
+   <g id="text_26">
+    <text style="fill: #222831; text-anchor: start" x="82.8626" y="84.521475" transform="rotate(-0 82.8626 84.521475)" font-family="Arial, Liberation Sans, sans-serif" font-size="9.7" font-weight="400">Naive Bayes</text>
+   </g>
+   <g id="line2d_18">
+    <path d="M 150.409459 81.126475  L 161.321959 81.126475  L 172.234459 81.126475  " style="fill: none; stroke-dasharray: 8.5,4.25; stroke-dashoffset: 0; stroke: #00785c; stroke-width: 1.7" />
+    <defs>
+     <path id="mdbbcb29d57" d="M -3 3  L 3 3  L 3 -3  L -3 -3  z " style="stroke: #ffffff; stroke-width: 0.7; stroke-linejoin: miter" />
+    </defs>
+    <g>
+     <use xlink:href="#mdbbcb29d57" x="161.321959" y="81.126475" style="fill: #00785c; stroke: #ffffff; stroke-width: 0.7; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_27">
+    <text style="fill: #222831; text-anchor: start" x="177.278459" y="84.521475" transform="rotate(-0 177.278459 84.521475)" font-family="Arial, Liberation Sans, sans-serif" font-size="9.7" font-weight="400">Logistic regression</text>
+   </g>
+   <g id="line2d_19">
+    <path d="M 271.241147 81.126475  L 282.153647 81.126475  L 293.066147 81.126475  " style="fill: none; stroke-dasharray: 8.5,3.06,1.87,3.06; stroke-dashoffset: 0; stroke: #ac4e13; stroke-width: 1.7" />
+    <defs>
+     <path id="mb42bc1441b" d="M 0 -3  L -3 3  L 3 3  z " style="stroke: #ffffff; stroke-width: 0.7; stroke-linejoin: miter" />
+    </defs>
+    <g>
+     <use xlink:href="#mb42bc1441b" x="282.153647" y="81.126475" style="fill: #ac4e13; stroke: #ffffff; stroke-width: 0.7; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_28">
+    <text style="fill: #222831; text-anchor: start" x="298.110147" y="84.521475" transform="rotate(-0 298.110147 84.521475)" font-family="Arial, Liberation Sans, sans-serif" font-size="9.7" font-weight="400">Linear SVM</text>
+   </g>
+   <g id="line2d_20">
+    <path d="M 361.881584 81.126475  L 372.794084 81.126475  L 383.706584 81.126475  " style="fill: none; stroke-dasharray: 3.15,3.6; stroke-dashoffset: 0; stroke: #5b626b; stroke-width: 1.5" />
+   </g>
+   <g id="text_29">
+    <text style="fill: #222831; text-anchor: start" x="388.750584" y="84.521475" transform="rotate(-0 388.750584 84.521475)" font-family="Arial, Liberation Sans, sans-serif" font-size="9.7" font-weight="400">All ham (0% FPR, 100% FNR)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc608bd3775">
+   <rect x="71.064" y="131.0616" width="238.9104" height="151.8588" />
+  </clipPath>
+  <clipPath id="p69428ca1af">
+   <rect x="395.928" y="131.0616" width="238.9104" height="151.8588" />
+  </clipPath>
+ </defs>
+</svg>

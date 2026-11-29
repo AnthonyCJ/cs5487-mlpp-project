@@ -1,0 +1,43 @@
+{
+  "dataset": "SMS Spam Collection v.1",
+  "repository": "UCI Machine Learning Repository",
+  "dataset_id": 228,
+  "source_page": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+  "download_url": "https://archive.ics.uci.edu/static/public/228/sms%2Bspam%2Bcollection.zip",
+  "doi": "https://doi.org/10.24432/C5CC84",
+  "attribution": "Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection [Dataset]. UCI Machine Learning Repository.",
+  "original_paper_reference_from_readme": "Almeida, T.A., Gomez Hidalgo, J.M., Yamakami, A. Contributions to the study of SMS Spam Filtering: New Collection and Results. ACM DOCENG 2011. Citation metadata only; paper not newly read in this pilot.",
+  "source_page_checked_date": "2026-11-18",
+  "source_page_advertised_instances": 5574,
+  "download": {
+    "started_utc": "2026-11-18T04:28:35.4637538+00:00",
+    "finished_utc": "2026-11-18T04:28:42.0347848+00:00",
+    "wall_seconds": 6.5670663,
+    "http_status": 200,
+    "method": "HTTPS (PowerShell Invoke-WebRequest)",
+    "archive": "sms+spam+collection.zip",
+    "bytes": 203415,
+    "sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3"
+  },
+  "files": {
+    "SMSSpamCollection": {
+      "bytes": 477907,
+      "sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+      "decoding": "UTF-8 strict; LF physical line numbers starting at 1"
+    },
+    "readme": {
+      "bytes": 5868,
+      "sha256": "8753cd2d3cab68f80c8257851b8c2037778c267f55accb6fd1b5a2e32d36a84e",
+      "decoding": "UTF-8 strict failed at byte 1741; Latin-1 lossless byte mapping used to read usage/license sections. Original encoding is not explicitly declared; the non-ASCII byte values are 233, 237, 243, also compatible with Windows-1252. Original bytes unchanged."
+    }
+  },
+  "use_conditions": {
+    "uci_page_license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_readme": "Copyright retained by Tiago Agostinho de Almeida and Jose Maria Gomez Hidalgo; corpus provided freely with no limitations except its stated disclaimer and liability terms. README asks for citation and appreciates a notification email.",
+    "handling": "Original archive, data and README retained with attribution and disclaimer. Derived tables document grouping, sampling, vectorization and case redaction."
+  },
+  "extraction": "Only the two expected members SMSSpamCollection and readme were extracted; ZIP CRC and extracted byte readback passed. No downloaded code was executed.",
+  "changes_to_original_files": "None",
+  "metadata_edition": "research-1"
+}

@@ -1,0 +1,38 @@
+{
+  "train": {
+    "n": 160,
+    "tn": 140,
+    "fp": 0,
+    "fn": 0,
+    "tp": 20,
+    "actual_ham": 140,
+    "actual_spam": 20,
+    "predicted_spam": 20,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "spam_precision": 1.0,
+    "spam_recall": 1.0,
+    "spam_f1": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "ap": 1.0
+  },
+  "dev_eval": {
+    "n": 600,
+    "tn": 527,
+    "fp": 0,
+    "fn": 50,
+    "tp": 23,
+    "actual_ham": 527,
+    "actual_spam": 73,
+    "predicted_spam": 23,
+    "accuracy": 0.9166666666666666,
+    "macro_f1": 0.7169384057971014,
+    "spam_precision": 1.0,
+    "spam_recall": 0.3150684931506849,
+    "spam_f1": 0.4791666666666667,
+    "fpr": 0.0,
+    "fnr": 0.684931506849315,
+    "ap": 0.8909194647621032
+  }
+}

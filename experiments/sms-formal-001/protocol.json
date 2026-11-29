@@ -1,0 +1,135 @@
+{
+  "experiment": "sms-formal-001",
+  "version": "1.0",
+  "design_version": "1.2.2",
+  "design_sha256": "c0e8e623c85162c45290258913409f6f1d15806cbaedb9c16e691b2d44441b10",
+  "frozen_utc": "2026-11-27T03:09:26.930114+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "scikit-learn": "1.4.2",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "joblib": "1.4.2",
+    "threadpoolctl": "2.2.0",
+    "pandas": "2.2.2",
+    "python": "3.12.4"
+  },
+  "source_attribution": "Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection [Dataset]. UCI Machine Learning Repository.",
+  "raw_reading": "Stream bytes for SHA256 and LF offsets. Decode only allowlisted representatives by seek.",
+  "seeds": [
+    20261120,
+    20261121,
+    20261122
+  ],
+  "sizes": [
+    160,
+    800,
+    2000
+  ],
+  "train_counts": {
+    "160": {
+      "ham": 140,
+      "spam": 20
+    },
+    "800": {
+      "ham": 700,
+      "spam": 100
+    },
+    "2000": {
+      "ham": 1750,
+      "spam": 250
+    }
+  },
+  "candidate_order": {
+    "NB": [
+      1,
+      0.1,
+      0.01
+    ],
+    "LR": [
+      0.1,
+      1,
+      10
+    ],
+    "SVM": [
+      0.1,
+      1,
+      10
+    ]
+  },
+  "solver_seed": 42,
+  "vectorizer": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "lowercase": true,
+    "max_features": 5000,
+    "norm": "l2",
+    "stop_words": null,
+    "min_df": 1,
+    "max_df": 1.0,
+    "use_idf": true,
+    "smooth_idf": true,
+    "sublinear_tf": false,
+    "binary": false,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "strip_accents": null
+  },
+  "default_model_options": {
+    "NB": {
+      "alpha": 1,
+      "force_alpha": true,
+      "fit_prior": true,
+      "class_prior": null
+    },
+    "LR": {
+      "penalty": "l2",
+      "solver": "liblinear",
+      "dual": false,
+      "C": 1,
+      "class_weight": null,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "random_state": 42,
+      "tol": 0.0001,
+      "max_iter": 1000
+    },
+    "SVM": {
+      "penalty": "l2",
+      "loss": "squared_hinge",
+      "dual": "auto",
+      "C": 1,
+      "class_weight": null,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "random_state": 42,
+      "tol": 0.0001,
+      "max_iter": 5000
+    }
+  },
+  "r_planned_representatives": 1006,
+  "r_expected_denominators": {
+    "ham": 876,
+    "spam": 130
+  },
+  "eligibility": "Completed valid candidate, finite correctly oriented scores, correct identity and cache. LR/SVM: no convergence warning and recorded maximum n_iter strictly below max_iter. NB convergence not applicable.",
+  "selection": "Unrounded E macro-F1, within 1e-12 of highest eligible, first fixed candidate in design order.",
+  "reference": "Same seed/method 2000-selected numerical parameter on the SAME small training set/representation.",
+  "score": "NB log P(spam)-log P(ham), ordered LR/SVM decision_function, default predict with exact zeros preserved.",
+  "coverage": "Token occurrences. Null/no_analyzer_tokens at zero denominator; zero when tokens miss. Aggregate counts by representation and split.",
+  "final": "Lock roles, inputs, cases, statistic rules before one joint opening. Complete and read back predictions/coverage/baseline before examining any final metric or example.",
+  "statistics": "Design §§5–6. Paired directions within truth and identity, unrounded scores, fixed 95% Wilson z=1.95996398454.",
+  "case_rule": [
+    "common_fn",
+    "any_fp",
+    "any_disagreement",
+    "all_correct_spam",
+    "all_correct_ham"
+  ],
+  "training_unit": "Exact-text representative; no repeat-row weighting.",
+  "metadata_edition": "research-1",
+  "license": "CC BY 4.0",
+  "source_doi": "10.24432/C5CC84"
+}

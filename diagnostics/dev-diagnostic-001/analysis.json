@@ -1,0 +1,448 @@
+{
+  "selected": {
+    "NB": {
+      "run_id": "B_NB_n2000_s42_p0p01",
+      "param": 0.01,
+      "macro_f1": 0.9471111141247228
+    },
+    "LR": {
+      "run_id": "B_LR_n2000_s42_p10",
+      "param": 10,
+      "macro_f1": 0.954094940010433
+    },
+    "SVM": {
+      "run_id": "A_SVM_n2000_s42_p1",
+      "param": 1,
+      "macro_f1": 0.9590600180135921
+    }
+  },
+  "baseline": {
+    "n": 600,
+    "tn": 527,
+    "fp": 0,
+    "fn": 73,
+    "tp": 0,
+    "actual_ham": 527,
+    "actual_spam": 73,
+    "predicted_spam": 0,
+    "accuracy": 0.8783333333333333,
+    "macro_f1": 0.4676131322094055,
+    "spam_precision": null,
+    "spam_recall": 0.0,
+    "spam_f1": 0.0,
+    "fpr": 0.0,
+    "fnr": 1.0,
+    "ap": 0.12166666666666667
+  },
+  "repeat_statistics": {
+    "NB": {
+      "macro_f1": {
+        "mean": 0.9523477179182085,
+        "minimum": 0.9471111141247228,
+        "maximum": 0.9590600180135921
+      },
+      "spam_recall": {
+        "mean": 0.867579908675799,
+        "minimum": 0.863013698630137,
+        "maximum": 0.8767123287671232
+      },
+      "fpr": {
+        "mean": 0.003795066413662239,
+        "minimum": 0.0018975332068311196,
+        "maximum": 0.0056925996204933585
+      },
+      "fnr": {
+        "mean": 0.1324200913242009,
+        "minimum": 0.1232876712328767,
+        "maximum": 0.136986301369863
+      },
+      "ap": {
+        "mean": 0.9630299491767051,
+        "minimum": 0.9611267893488454,
+        "maximum": 0.9658230442967495
+      }
+    },
+    "LR": {
+      "macro_f1": {
+        "mean": 0.9584792981439133,
+        "minimum": 0.954094940010433,
+        "maximum": 0.9672480144108737
+      },
+      "spam_recall": {
+        "mean": 0.863013698630137,
+        "minimum": 0.8493150684931506,
+        "maximum": 0.8904109589041096
+      },
+      "fpr": {
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "fnr": {
+        "mean": 0.136986301369863,
+        "minimum": 0.1095890410958904,
+        "maximum": 0.1506849315068493
+      },
+      "ap": {
+        "mean": 0.9786903262903761,
+        "minimum": 0.9755101830923959,
+        "maximum": 0.9805537913242535
+      }
+    },
+    "SVM": {
+      "macro_f1": {
+        "mean": 0.9617503501779499,
+        "minimum": 0.9585360459973463,
+        "maximum": 0.967654986522911
+      },
+      "spam_recall": {
+        "mean": 0.8812785388127854,
+        "minimum": 0.863013698630137,
+        "maximum": 0.9041095890410958
+      },
+      "fpr": {
+        "mean": 0.001265022137887413,
+        "minimum": 0.0,
+        "maximum": 0.0018975332068311196
+      },
+      "fnr": {
+        "mean": 0.1187214611872146,
+        "minimum": 0.0958904109589041,
+        "maximum": 0.136986301369863
+      },
+      "ap": {
+        "mean": 0.9776014431098176,
+        "minimum": 0.9724192721880487,
+        "maximum": 0.9804279407638212
+      }
+    }
+  },
+  "p_medians": {
+    "NB": 0.863013698630137,
+    "LR": 0.8493150684931506,
+    "SVM": 0.8767123287671232
+  },
+  "p_status": "not_triggered",
+  "pairwise": [
+    {
+      "models": [
+        "NB",
+        "LR"
+      ],
+      "prediction_disagreements": 8,
+      "both_correct": 584,
+      "both_wrong": 8,
+      "first_only_wrong": 5,
+      "second_only_wrong": 3
+    },
+    {
+      "models": [
+        "NB",
+        "SVM"
+      ],
+      "prediction_disagreements": 7,
+      "both_correct": 585,
+      "both_wrong": 8,
+      "first_only_wrong": 5,
+      "second_only_wrong": 2
+    },
+    {
+      "models": [
+        "LR",
+        "SVM"
+      ],
+      "prediction_disagreements": 3,
+      "both_correct": 588,
+      "both_wrong": 9,
+      "first_only_wrong": 2,
+      "second_only_wrong": 1
+    }
+  ],
+  "common_fn": [
+    "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L00956",
+    "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01270",
+    "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01941",
+    "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L02365",
+    "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L03502",
+    "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04299",
+    "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04950",
+    "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L05543"
+  ],
+  "unique_errors": {
+    "NB": [
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01038",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01508",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L03887",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04601",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L05113"
+    ],
+    "LR": [
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L00135",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01046"
+    ],
+    "SVM": [
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L00440"
+    ]
+  },
+  "fn_by_model": {
+    "NB": [
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L00956",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01270",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01508",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01941",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L02365",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L03502",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04299",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04950",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L05113",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L05543"
+    ],
+    "LR": [
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L00135",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L00956",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01046",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01270",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01778",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01941",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L02365",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L03502",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04299",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04950",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L05543"
+    ],
+    "SVM": [
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L00956",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01270",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01778",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01941",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L02365",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L03502",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04299",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04950",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L05543"
+    ]
+  },
+  "fp_by_model": {
+    "NB": [
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L01038",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L03887",
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L04601"
+    ],
+    "LR": [],
+    "SVM": [
+      "uci228:7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d:L00440"
+    ]
+  },
+  "error_union_count": 17,
+  "all_three_correct": 583,
+  "cases_missing_categories": [],
+  "features": [
+    {
+      "subset": "T160_s42",
+      "features": 1068,
+      "train_zero": 0,
+      "dev_zero": 5
+    },
+    {
+      "subset": "T2000_s42",
+      "features": 4976,
+      "train_zero": 1,
+      "dev_zero": 2
+    },
+    {
+      "subset": "T2000_s43",
+      "features": 4989,
+      "train_zero": 1,
+      "dev_zero": 2
+    },
+    {
+      "subset": "T2000_s44",
+      "features": 5000,
+      "train_zero": 2,
+      "dev_zero": 2
+    },
+    {
+      "subset": "T800_s42",
+      "features": 2818,
+      "train_zero": 0,
+      "dev_zero": 2
+    }
+  ],
+  "attempts": [
+    {
+      "run_id": "A_NB_n160_s42_p1",
+      "status": "failed",
+      "actual_classifier_fit": false,
+      "new_feature_attempt": true,
+      "reason": "Object of type int32 is not JSON serializable"
+    },
+    {
+      "run_id": "A_LR_n160_s42_p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "A_SVM_n160_s42_p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "A_NB_n800_s42_p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": true,
+      "reason": null
+    },
+    {
+      "run_id": "A_LR_n800_s42_p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "A_SVM_n800_s42_p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "A_NB_n2000_s42_p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": true,
+      "reason": null
+    },
+    {
+      "run_id": "A_LR_n2000_s42_p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "A_SVM_n2000_s42_p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "B_NB_n2000_s42_p0p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "B_NB_n2000_s42_p0p01",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "B_LR_n2000_s42_p0p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "B_LR_n2000_s42_p10",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "B_SVM_n2000_s42_p0p1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "B_SVM_n2000_s42_p10",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "C_NB_n2000_s43_pselected",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": true,
+      "reason": null
+    },
+    {
+      "run_id": "C_LR_n2000_s43_pselected",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "C_SVM_n2000_s43_pselected",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "C_NB_n2000_s44_pselected",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": true,
+      "reason": null
+    },
+    {
+      "run_id": "C_LR_n2000_s44_pselected",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "C_SVM_n2000_s44_pselected",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": false,
+      "reason": null
+    },
+    {
+      "run_id": "A_NB_n160_s42_p1_X1",
+      "status": "completed",
+      "actual_classifier_fit": true,
+      "new_feature_attempt": true,
+      "reason": null
+    }
+  ],
+  "classifier_budget_count": 22,
+  "actual_classifier_fits": 21,
+  "feature_fit_attempts": 6,
+  "exception_retries": 1,
+  "training_overlap": {
+    "T2000_s42/T2000_s43": 1142,
+    "T2000_s42/T2000_s44": 1124,
+    "T2000_s43/T2000_s44": 1119
+  },
+  "protected_test_groups": 1006,
+  "final_excluded_original_rows": 4485,
+  "final_excluded_exact_groups": 4153,
+  "current_used_exact_groups": 3846,
+  "current_viewed_exact_groups": 5,
+  "caveats": [
+    "E used for parameter selection; C reuses E and cannot eliminate selection bias",
+    "Wilson intervals are descriptive finite-sample references; family dependence may narrow them",
+    "Repeated E observations are not 1800 independent samples",
+    "Scale changes representation and classifier jointly; no causal isolation",
+    "P not triggered does not establish absence of prior/weight effects"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "status": "succeeded",
+  "category": "",
+  "exception": "",
+  "value": {
+    "run_id": "s20261121-n2000-SVM-p10",
+    "model_id": "s20261121-n2000-SVM-p10",
+    "seed": 20261121,
+    "size": 2000,
+    "method": "SVM",
+    "param": 10,
+    "attempt_id": "C054",
+    "feature_id": "s20261121-n2000-F006-a6be943e8c323fdd",
+    "valid": 1,
+    "score_name": "decision_function_oriented_to_spam",
+    "model_path": "models/C054/estimator.joblib",
+    "model_sha256": "87992d1925e82bea239a47426c5899196ea06f66e01d8587ee57309a03fbdb85",
+    "priority": 3,
+    "metadata_path": "models/C054/metadata.json",
+    "metadata_sha256": "42b2b487dd7ede7e8dd42fd505bd7a88a68a0a0ec482ca91d48d2f61276115ab",
+    "model_cache_key_sha256": "a26de6733d5dd59ef5601a552504f5c36f71d3db21bd2fc996e36a414ec94b79",
+    "parameters_sha256": "e5a0ab07bf2b2ef5c30e8fbd4b34abf4c90cf7f5d1b4865ed8d4b8477145ebcd",
+    "e_macro_f1": 0.9672480144108737,
+    "replay_status": "passed",
+    "reason": ""
+  },
+  "attempt_id": "C054",
+  "run_id": "s20261121-n2000-SVM-p10",
+  "finished_utc": "2026-11-27T03:09:42.913960+00:00",
+  "elapsed_monotonic_seconds": 0.1869999999180436
+}

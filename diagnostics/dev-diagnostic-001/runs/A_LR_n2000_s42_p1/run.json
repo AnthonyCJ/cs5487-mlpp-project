@@ -1,0 +1,59 @@
+{
+  "run_id": "A_LR_n2000_s42_p1",
+  "status": "completed",
+  "started_utc": "2026-11-18T08:51:24.101093+00:00",
+  "script_sha256": "6b531068bceb0daa2828b6841da240d2511b6a5ec90b43b6bf6af344caf7d94c",
+  "config_sha256": "42cf4aeaa7fde9867710df7644f7c5d0243eb52b7b56aae707edc43b723e0e7f",
+  "classifier_fit_started": true,
+  "feature_fit_started": false,
+  "fit_started_utc": "2026-11-18T08:51:24.276270+00:00",
+  "reason": null,
+  "finished_utc": "2026-11-18T08:51:24.363523+00:00",
+  "job_seconds": 0.26271170005202293,
+  "fit_seconds": 0.0444112999830395,
+  "feature_fit_id": "T2000_s42",
+  "effective_params": {
+    "C": 1,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 1000,
+    "multi_class": "auto",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "liblinear",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "n_iter": [
+    8
+  ],
+  "classes": [
+    "ham",
+    "spam"
+  ],
+  "positive_label": "spam",
+  "score_name": "decision_function_oriented_to_spam",
+  "default_label_rule": "model.predict; exact-zero ties preserved",
+  "score_direction_checks": {
+    "train": {
+      "nonzero_mismatches": 0,
+      "exact_zero_count": 0,
+      "zero_prediction_labels": {}
+    },
+    "dev_eval": {
+      "nonzero_mismatches": 0,
+      "exact_zero_count": 0,
+      "zero_prediction_labels": {}
+    }
+  },
+  "warnings": [],
+  "artifacts": {
+    "predictions.csv": "c8a729f3e28647d303690aae1771810e223a7648188efb4130b8432ce0029ec8",
+    "metrics.json": "be0e3d1a13a11dda8dd005733d9b89e05a2000a9829e3ee7d17f5af20860055d"
+  }
+}

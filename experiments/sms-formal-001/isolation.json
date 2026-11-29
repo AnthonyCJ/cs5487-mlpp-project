@@ -1,0 +1,332 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-27T03:07:53.854960+00:00",
+  "role_counts": {
+    "T": {
+      "rows": 3813,
+      "groups": 3542,
+      "families": 3529
+    },
+    "E": {
+      "rows": 660,
+      "groups": 600,
+      "families": 600
+    },
+    "R": {
+      "rows": 1089,
+      "groups": 1006,
+      "families": 999
+    },
+    "Q": {
+      "rows": 2,
+      "groups": 2,
+      "families": 2
+    },
+    "W": {
+      "rows": 10,
+      "groups": 9,
+      "families": 9
+    }
+  },
+  "pairwise": [
+    {
+      "a": "T",
+      "b": "E",
+      "group_id": 0,
+      "family_id": 0
+    },
+    {
+      "a": "T",
+      "b": "R",
+      "group_id": 0,
+      "family_id": 0
+    },
+    {
+      "a": "E",
+      "b": "R",
+      "group_id": 0,
+      "family_id": 0
+    }
+  ],
+  "old_rows": 229,
+  "old_groups": 209,
+  "old_families": 209,
+  "old_family_expanded_groups": 211,
+  "old_overlap_with_e_or_r": 0,
+  "r_history_flag_ones": 0,
+  "historical_predictions": [
+    {
+      "path": "pilot/predictions.csv",
+      "sha256": "4990920f82cdb126e6b2e923d2e984741790b6e861ad38a4b17595304d248815",
+      "rows": 40,
+      "unique_ids": 40,
+      "role_counts": {
+        "T": 40
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/predictions.csv",
+      "sha256": "db3cf3ac0532133088748565536b4ca5c588f864c2af88a2aabbe056c4fc410c",
+      "rows": 45480,
+      "unique_ids": 3846,
+      "role_counts": {
+        "T": 32880,
+        "E": 12600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/majority-baseline.csv",
+      "sha256": "4a3a02d474036d237670ee1a3a405cedc3c6aeac10242ab06dcd73bc4f938fb6",
+      "rows": 600,
+      "unique_ids": 600,
+      "role_counts": {
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_LR_n160_s42_p1/predictions.csv",
+      "sha256": "8a16a52fedfc15079423b2961fe8973c9007b928d234820a9d2760a6d5c93ab1",
+      "rows": 760,
+      "unique_ids": 760,
+      "role_counts": {
+        "T": 160,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_LR_n2000_s42_p1/predictions.csv",
+      "sha256": "c8a729f3e28647d303690aae1771810e223a7648188efb4130b8432ce0029ec8",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_LR_n800_s42_p1/predictions.csv",
+      "sha256": "076fc0fd4b7b6b8d80059f16b17f61d5cd0c136e1d73d3adb8ee6f63d1de0c80",
+      "rows": 1400,
+      "unique_ids": 1400,
+      "role_counts": {
+        "T": 800,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_NB_n160_s42_p1_X1/predictions.csv",
+      "sha256": "184ccc5225f8fb1747e10186fa658f8058af2de141d14b976596cf1bf249d734",
+      "rows": 760,
+      "unique_ids": 760,
+      "role_counts": {
+        "T": 160,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_NB_n2000_s42_p1/predictions.csv",
+      "sha256": "bf1ca158d301369899f30d641c91ed7a2a0bc9978e299b973e54ee6d55ac305f",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_NB_n800_s42_p1/predictions.csv",
+      "sha256": "1f1a316f456109ed7a912c96ceecbd8b2bb778c47498b505b9897004cc861eec",
+      "rows": 1400,
+      "unique_ids": 1400,
+      "role_counts": {
+        "T": 800,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_SVM_n160_s42_p1/predictions.csv",
+      "sha256": "15768c5b8711f76ec8168b99931deaf9f68561c3389074eb148ed8e6e0a2c91e",
+      "rows": 760,
+      "unique_ids": 760,
+      "role_counts": {
+        "T": 160,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_SVM_n2000_s42_p1/predictions.csv",
+      "sha256": "cae34f9b08b5e4b4d5a251a72bdea978888a6f87fd9b37e3a697ae914c43c951",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/A_SVM_n800_s42_p1/predictions.csv",
+      "sha256": "d50bdd5ed19395e3f2b02bcf49473aeccaaae44124dff6d167f51ba036fbb90e",
+      "rows": 1400,
+      "unique_ids": 1400,
+      "role_counts": {
+        "T": 800,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/B_LR_n2000_s42_p0p1/predictions.csv",
+      "sha256": "7d39d2e7a049c5b3e0b2ee9a01bd2785fcbe326666af8a65b7f511b16e52ab17",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/B_LR_n2000_s42_p10/predictions.csv",
+      "sha256": "97e9d2175a9350de6599961aad876996826dde95e30a98dc4026d9644aeadc7c",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/B_NB_n2000_s42_p0p01/predictions.csv",
+      "sha256": "e2e788869e4a03dd0328fcf2ef1612d3d65c3cfc68220e594a39945895b2e4ef",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/B_NB_n2000_s42_p0p1/predictions.csv",
+      "sha256": "9c460600255c819fa39010b13f1c2c9c02e97fd06064540312cecf532ab9a6d0",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/B_SVM_n2000_s42_p0p1/predictions.csv",
+      "sha256": "d250117de6d0a41c52a0ec0087064ba5260b4c1c0f6c2a49349819a55c9265ed",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/B_SVM_n2000_s42_p10/predictions.csv",
+      "sha256": "dbebb4128c366aece9d4740100024c066abf1a7eac2d557fe945b0545e9b280e",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/C_LR_n2000_s43_pselected/predictions.csv",
+      "sha256": "8127ced1494f619e75d237cb80a93f21aaa273edfb508b0fbf6ec453bc83cb61",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/C_LR_n2000_s44_pselected/predictions.csv",
+      "sha256": "baaeb051c0cdf7c22237837462d93030670925e52aed636615989e079df751fa",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/C_NB_n2000_s43_pselected/predictions.csv",
+      "sha256": "c34f292b81188b1f6c9322b12a6f016c38de3cdef7fa4949338f136a55686c39",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/C_NB_n2000_s44_pselected/predictions.csv",
+      "sha256": "1673213869acce26e68ee83fa1ebe61af6e031e7819af7c3cf87cb4e4768c50b",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/C_SVM_n2000_s43_pselected/predictions.csv",
+      "sha256": "ac299aaadbe12aa23a1970bd05e291abab95bbac94c3853706bc5983b421ef6c",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    },
+    {
+      "path": "diagnostics/dev-diagnostic-001/runs/C_SVM_n2000_s44_pselected/predictions.csv",
+      "sha256": "d74af4596388492654bc9f05c94b7e40ef6c3dc2fdb46c5076dcabcdd33a7275",
+      "rows": 2600,
+      "unique_ids": 2600,
+      "role_counts": {
+        "T": 2000,
+        "E": 600
+      },
+      "r_matches": 0
+    }
+  ],
+  "final_role": "sealed",
+  "excluded_roles": [
+    "Q",
+    "W"
+  ],
+  "historical_audit_status": "passed",
+  "development_label_roles": [
+    "T",
+    "E"
+  ],
+  "metadata_edition": "research-1"
+}

@@ -1,0 +1,80 @@
+{
+  "started_utc": "2026-11-18T08:48:07.050966+00:00",
+  "finished_utc": "2026-11-18T08:48:07.239505+00:00",
+  "status": "passed",
+  "failures": [],
+  "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "design_sha256": "aab2897b61a56917b206134dca711b40a1f7610eeda47e181f6d814d6d1df833",
+  "pilot_record_sha256": "9929a84bfe945ab10e4c08cab0a0316e449795eae032e6a8c1317aa0bd2b6114",
+  "raw_rows": 5574,
+  "exact_groups": 5159,
+  "old_excluded_groups": 209,
+  "old_excluded_rows": 229,
+  "old_exposed_families": 209,
+  "groups_in_old_exposed_families": 211,
+  "total_families": 5137,
+  "family_size_histogram": {
+    "1": 5120,
+    "2": 13,
+    "3": 3,
+    "4": 1
+  },
+  "cross_label_families": 0,
+  "maximum_family_groups": 4,
+  "roles": {
+    "R": {
+      "groups": 1006,
+      "original_rows": 1089,
+      "labels": {
+        "ham": 876,
+        "spam": 130
+      },
+      "families": 999
+    },
+    "E": {
+      "groups": 600,
+      "original_rows": 660,
+      "labels": {
+        "ham": 527,
+        "spam": 73
+      },
+      "families": 600
+    },
+    "T": {
+      "groups": 3542,
+      "original_rows": 3813,
+      "labels": {
+        "spam": 434,
+        "ham": 3108
+      },
+      "families": 3529
+    },
+    "Q": {
+      "groups": 2,
+      "original_rows": 2,
+      "labels": {
+        "spam": 2
+      },
+      "families": 2
+    },
+    "W": {
+      "groups": 9,
+      "original_rows": 10,
+      "labels": {
+        "ham": 6,
+        "spam": 3
+      },
+      "families": 9
+    }
+  },
+  "r_seed_groups": 1000,
+  "implementation": "sorted original line; sklearn train_test_split(test_size=n,stratify=labels); expand R before E",
+  "no_candidate_test_text_displayed": true,
+  "no_classifier_or_feature_fit": true,
+  "identity_and_family_isolation": "passed",
+  "old_160_retained": true,
+  "artifacts": {
+    "samples.csv": "8defd8521c1f448167db5180cbe0ec70b972d6c959590870eb7d28ac59cc82aa",
+    "membership.csv": "3741660763891d5a333785c7d5f170c30c80247511829dfe2b8158a3327a4e72"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "config_version": "pilot-001-v1",
+  "purpose": "Chain validation only; not a formal experiment protocol or model-selection exercise",
+  "rule_version": "topic-selection v1.6",
+  "source_relative_to_project": "data/raw/uci-sms-spam-collection/SMSSpamCollection",
+  "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "deduplication": "lowercase-strip-collapse-whitespace-v1",
+  "duplicate_policy": "Lowest original line represents same-label group; exclude all mixed-label groups; do not treat normalization as model text preprocessing",
+  "sample_size": 200,
+  "train_size": 160,
+  "evaluation_size": 40,
+  "seed": 42,
+  "sampling": "Stratified train_test_split selects 200 representatives from original-line-sorted candidates; a second stratified train_test_split makes 160/40, both random_state=42",
+  "vectorizer": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "lowercase": true,
+    "max_features": 5000,
+    "norm": "l2",
+    "stop_words": null,
+    "min_df": 1,
+    "max_df": 1.0,
+    "use_idf": true,
+    "smooth_idf": true,
+    "sublinear_tf": false,
+    "binary": false,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "strip_accents": null
+  },
+  "models": {
+    "NB": {
+      "alpha": 1.0
+    },
+    "LR": {
+      "penalty": "l2",
+      "C": 1.0,
+      "solver": "liblinear",
+      "max_iter": 1000,
+      "random_state": 42
+    },
+    "LinearSVM": {
+      "penalty": "l2",
+      "C": 1.0,
+      "loss": "squared_hinge",
+      "dual": "auto",
+      "max_iter": 5000,
+      "random_state": 42
+    }
+  },
+  "positive_label": "spam",
+  "confusion_matrix_order": [
+    "ham",
+    "spam"
+  ],
+  "metric_undefined_policy": "JSON null if denominator is zero; explicit notice; no tuning in response",
+  "web_exposure_source": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection#variable-information",
+  "web_exposure_scope": "Previously exposed web examples and exact-text groups were excluded from pilot selection and the final test.",
+  "web_exposures": [
+    {
+      "id": "P01",
+      "label": "ham",
+      "excerpt_normalized_chars": 27,
+      "excerpt_sha256": "60d743bcbe571260fd769582a5789e76ec237a5b73d790f2fa6bd0a25bf7781f",
+      "anchor": "what you doing?",
+      "match_method": "exact-normalized-sha256"
+    },
+    {
+      "id": "P02",
+      "label": "ham",
+      "excerpt_normalized_chars": 29,
+      "excerpt_sha256": "72043182860f3efd93f7cfddccc9d25eeeba0d0b7c7fc80aab7e14c031b22410",
+      "anchor": "ok lar... joking",
+      "match_method": "exact-normalized-sha256"
+    },
+    {
+      "id": "P03",
+      "label": "ham",
+      "excerpt_normalized_chars": 47,
+      "excerpt_sha256": "83d7e8f0d0aebed00c970d06dc02eb5105219714f06c4ebe79e91ac61beedbf8",
+      "anchor": "dun say so early",
+      "match_method": "unique-anchor-plus-reviewed-display-difference",
+      "reviewed_raw_group_sha256": "7e3d0cfb9f024b4284d216252697756120a387e2e70303248b32ecd407411b40",
+      "reviewed_original_line": 4,
+      "difference": "The page omits the original leading 'U '; the remainder agrees after normalization."
+    },
+    {
+      "id": "P04",
+      "label": "ham",
+      "excerpt_normalized_chars": 51,
+      "excerpt_sha256": "acd016d52f1529668e9f2ec9de58137f5bfbe33e03ee3bc43c89c2d1a83b6966",
+      "anchor": "my no. in luton",
+      "match_method": "exact-normalized-sha256"
+    },
+    {
+      "id": "P05",
+      "label": "ham",
+      "excerpt_normalized_chars": 24,
+      "excerpt_sha256": "85f0f6a8a2878626bcf8f0c73b6bb6148df9640b6c9ccf99a47d3467fbb9a1c1",
+      "anchor": "siva is in hostel",
+      "match_method": "exact-normalized-sha256"
+    },
+    {
+      "id": "P06",
+      "label": "ham",
+      "excerpt_normalized_chars": 158,
+      "excerpt_sha256": "8d6e3ec9830002a999bf88388f580682cb76e211c48eab8bec5337714e483f2a",
+      "anchor": "cos i was out shopping",
+      "match_method": "exact-normalized-sha256"
+    },
+    {
+      "id": "P07",
+      "label": "spam",
+      "excerpt_normalized_chars": 144,
+      "excerpt_sha256": "f55ba4a75cf32ee11d5f775f9c283b7776ea66ec8c803dde445c5d26b75bd94b",
+      "anchor": "freemsg: txt: call to no: 86888",
+      "match_method": "unique-anchor-plus-reviewed-display-difference",
+      "reviewed_raw_group_sha256": "082abae7dd952004fbe062a832e6e075249f82b58952a072127e451d8f67a30c",
+      "reviewed_original_line": 4603,
+      "difference": "The page drops the S in Subscribe and inserts a space after GBP/; remaining message agrees."
+    },
+    {
+      "id": "P08",
+      "label": "spam",
+      "excerpt_normalized_chars": 108,
+      "excerpt_sha256": "6a35b2fa64a16d4e04a092db69f1a142419d20ef0da408ae134d9ec23ddd92fc",
+      "anchor": "sunshine quiz!",
+      "match_method": "exact-normalized-sha256"
+    },
+    {
+      "id": "P09",
+      "label": "spam",
+      "excerpt_normalized_chars": 154,
+      "excerpt_sha256": "e60b0872bda7d1b05d9419629f2076b7f0fa77f0d2b4103f40f650778949c673",
+      "anchor": "your mobile no 07808726822",
+      "match_method": "unique-anchor-plus-reviewed-display-difference",
+      "reviewed_raw_group_sha256": "7c4bf6295bc3b7e1265510bb67d6bae51c60ccdbd2079608f31efa31249a1c50",
+      "reviewed_original_line": 4697,
+      "difference": "The page renders the original pound sign as L; remaining message agrees."
+    }
+  ],
+  "implementation_references": [
+    "https://scikit-learn.org/1.4/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html",
+    "https://scikit-learn.org/1.4/modules/generated/sklearn.svm.LinearSVC.html",
+    "https://scikit-learn.org/1.4/common_pitfalls.html#data-leakage"
+  ],
+  "additionally_exposed_original_lines": [
+    4,
+    4603,
+    4697
+  ],
+  "metadata_edition": "research-1"
+}

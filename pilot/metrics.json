@@ -1,0 +1,96 @@
+{
+  "purpose": "Chain validation only; not a formal experiment protocol or model-selection exercise",
+  "positive_label": "spam",
+  "confusion_matrix_order": [
+    "ham",
+    "spam"
+  ],
+  "models": {
+    "NB": {
+      "n": 40,
+      "tn": 35,
+      "fp": 0,
+      "fn": 5,
+      "tp": 0,
+      "actual_ham": 35,
+      "actual_spam": 5,
+      "predicted_spam": 0,
+      "accuracy": 0.875,
+      "spam_precision": null,
+      "spam_recall": 0.0,
+      "spam_f1": 0.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "confusion_matrix_ham_spam": [
+        [
+          35,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "undefined_metrics": [
+        "spam_precision"
+      ]
+    },
+    "LR": {
+      "n": 40,
+      "tn": 35,
+      "fp": 0,
+      "fn": 5,
+      "tp": 0,
+      "actual_ham": 35,
+      "actual_spam": 5,
+      "predicted_spam": 0,
+      "accuracy": 0.875,
+      "spam_precision": null,
+      "spam_recall": 0.0,
+      "spam_f1": 0.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "confusion_matrix_ham_spam": [
+        [
+          35,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "undefined_metrics": [
+        "spam_precision"
+      ]
+    },
+    "LinearSVM": {
+      "n": 40,
+      "tn": 35,
+      "fp": 0,
+      "fn": 4,
+      "tp": 1,
+      "actual_ham": 35,
+      "actual_spam": 5,
+      "predicted_spam": 1,
+      "accuracy": 0.9,
+      "spam_precision": 1.0,
+      "spam_recall": 0.2,
+      "spam_f1": 0.3333333333333333,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.8,
+      "confusion_matrix_ham_spam": [
+        [
+          35,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "undefined_metrics": []
+    }
+  },
+  "selection_or_ranking_performed": false
+}

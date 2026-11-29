@@ -1,0 +1,46 @@
+{
+  "run_id": "B_NB_n2000_s42_p0p1",
+  "status": "completed",
+  "started_utc": "2026-11-18T08:51:26.847555+00:00",
+  "script_sha256": "6b531068bceb0daa2828b6841da240d2511b6a5ec90b43b6bf6af344caf7d94c",
+  "config_sha256": "42cf4aeaa7fde9867710df7644f7c5d0243eb52b7b56aae707edc43b723e0e7f",
+  "classifier_fit_started": true,
+  "feature_fit_started": false,
+  "fit_started_utc": "2026-11-18T08:51:27.029115+00:00",
+  "reason": null,
+  "finished_utc": "2026-11-18T08:51:27.071622+00:00",
+  "job_seconds": 0.22374480008147657,
+  "fit_seconds": 0.0016723999287933111,
+  "feature_fit_id": "T2000_s42",
+  "effective_params": {
+    "alpha": 0.1,
+    "class_prior": null,
+    "fit_prior": true,
+    "force_alpha": true
+  },
+  "n_iter": null,
+  "classes": [
+    "ham",
+    "spam"
+  ],
+  "positive_label": "spam",
+  "score_name": "log_P_spam_minus_log_P_ham",
+  "default_label_rule": "model.predict; exact-zero ties preserved",
+  "score_direction_checks": {
+    "train": {
+      "nonzero_mismatches": 0,
+      "exact_zero_count": 0,
+      "zero_prediction_labels": {}
+    },
+    "dev_eval": {
+      "nonzero_mismatches": 0,
+      "exact_zero_count": 0,
+      "zero_prediction_labels": {}
+    }
+  },
+  "warnings": [],
+  "artifacts": {
+    "predictions.csv": "9c460600255c819fa39010b13f1c2c9c02e97fd06064540312cecf532ab9a6d0",
+    "metrics.json": "668306326f2d0cf7f184fe866e26c46719c2250530e08d11e971f68c9d43a790"
+  }
+}
