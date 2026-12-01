@@ -1,0 +1,238 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath}
+\usepackage[varvw]{newtxmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{rm}
+\hypersetup{pdftitle={How Training Size and Retuning Change SMS Filtering Errors},
+            pdfauthor={Xing Chunjie and Zhang Qi}}
+\makeatletter
+% The PowerPoint figure and vector tables already contain a PDF transparency group.
+\newcommand{\columnpdf}[1]{\begingroup
+  \ifdefined\Gread@transgroupfalse
+    \let\Gread@transgrouptrue\Gread@transgroupfalse
+  \fi
+  \includegraphics[width=\linewidth]{#1}\endgroup}
+\makeatother
+\ifdefined\pdfinterwordspaceon
+  \pdfinterwordspaceon
+  % Keep explicit PDF spaces in prose and let TeX position formula glyphs.
+  \AddToHook{cmd/(/before}{\pdfinterwordspaceoff}
+  \AddToHook{cmd/)/after}{\pdfinterwordspaceon}
+  \AddToHook{env/equation/before}{\pdfinterwordspaceoff}
+  \AddToHook{env/equation/after}{\pdfinterwordspaceon}
+  \AddToHook{env/tabular/before}{\pdfinterwordspaceoff}
+  \AddToHook{env/tabular/after}{\pdfinterwordspaceon}
+  \ifdefined\pdfsuppressptexinfo \pdfsuppressptexinfo=7 \fi
+\fi
+
+\begin{document}
+\title{How Training Size and Retuning Change\texorpdfstring{\\}{ }SMS Filtering Errors}
+\titlerunning{Training Size and SMS Filtering Errors}
+\author{Xing Chunjie (72655910) \and Zhang Qi (72655380)}
+\authorrunning{C. Xing and Q. Zhang}
+\institute{CS5487 Machine Learning: Principles and Practice}
+\maketitle
+
+\begin{abstract}
+A spam filter can block a legitimate pickup notice or deliver a fraudulent offer. Overall accuracy conceals which error grows as the training set shrinks. We tracked both errors on the English SMS Spam Collection with multinomial naive Bayes, logistic regression and a linear support vector machine. In three draws the methods shared nested sets of 2,000, 800 and 160 training messages, with common word features within each size. The same 600 labelled development messages served two selection rules. On each small set we either reused the value selected at 2,000 messages for that method and draw or chose a value for the small set. All nine largest-to-smallest comparisons yielded more missed spam. False positives rose in six, fell in two and were unchanged in one. On the first 160-message draw, retuning the support vector machine corrected 21 of the 74 misses under reuse and newly blocked two legitimate messages.
+\keywords{SMS spam filtering \and Training size \and False positives \and Paired error analysis}
+\end{abstract}
+
+\section{Introduction}
+
+A parcel pickup notice and an unsolicited prize offer can both ask the recipient to act immediately. A filter that blocks the notice makes a useful message harder to find. A filter that delivers the offer leaves the recipient to recognise it as spam. These mistakes affect different messages and are counted against different populations. When labelled spam is scarce, a filter may let many more spam messages through with little visible change in the fraction of legitimate messages it blocks.
+
+Experiments on the SMS Spam Collection have compared how often classifiers block legitimate messages and catch spam at a fixed training size~\cite{almeida2013,almeida2011}. Other work on the same collection has plotted accuracy as the number of training messages changes~\cite{merugu2019}. An accuracy curve alone leaves open which class accounts for a change. A further choice arises when labels are scarce. A practitioner might keep a smoothing or regularisation setting that worked on a larger training set, or use development labels to choose a setting for the smaller one. The published comparisons above do not identify which individual messages would change decisions under these two choices.
+
+We examine both questions on one test set and count blocked legitimate messages and missed spam separately. Within each draw, the three learning rules train on the same nested subsets and share features at each size. To study retuning, we hold the small training set and its feature matrix fixed. Only the rule for selecting the numerical parameter changes.
+
+The study makes three empirical contributions. First, it measures how reducing training size changes each type of error across methods and draws. Second, it traces changes caused by the parameter choice to messages that switch between correct and incorrect decisions, including changes that a net count conceals. Third, it links a prespecified disagreement case to its feature coverage across sizes. The same case provides a plausible explanation for lost detections and an observation that limits that explanation.
+
+\section{Related Work}
+
+\paragraph{Error trade-offs at a fixed size.}
+Almeida, G\'omez Hidalgo and Yamakami evaluated combinations of tokenisers and classifiers using 1,674 training messages and 3,900 test messages~\cite{almeida2011}. They reported spam caught and legitimate messages blocked alongside accuracy. The later study by Almeida, G\'omez Hidalgo and Silva used the same corpus and split~\cite{almeida2013}. Its logistic regression with one tokeniser caught 95.48\% of spam and blocked 2.09\% of legitimate messages. Its SVM with a different tokeniser caught 83.10\% and blocked 0.18\%, respectively. Those figures illustrate the practical importance of the two rates. Since both classifier and tokeniser differ, the contrast belongs to those combinations. Their common split also means that the two publications supply overlapping evidence.
+
+\paragraph{Training size and representation.}
+Merugu et al.\ varied training size from 500 to 5,000 on the same English corpus and plotted accuracy for several classifiers~\cite{merugu2019}. Their size curve does not show the two class-specific error counts at each point or the identities of messages affected by changing a parameter. Representation can itself alter the balance of errors. On Korean messages, Sohn et al.\ kept a maximum-entropy classifier fixed, varied lexical and stylistic features, and examined the trade-off on ROC curves~\cite{sohn2009}. Their study motivates keeping features common when comparing learning rules. Here we distinguish a change of the whole training procedure across sizes from a change of parameter on an identical small-set representation.
+
+\section{Method}
+
+\subsection{Message representatives and data separation}
+
+The English SMS Spam Collection, version 1, contains 4,827 legitimate messages (\emph{ham}) and 747 spam messages~\cite{uci,almeida2011}. We grouped the 5,574 records after lowercasing and collapsing whitespace. The earliest line in each group supplied its original text. Each of the 5,159 representatives counted once.
+
+Replacing URLs and digit runs with markers in the normalised text gave 5,137 template families. We excluded nine representatives previously inspected in public examples (nine whole families) and two others whose families contained a development message. Each of the 5,128 remaining families appeared in only one of the training, development and test sets. This rule can miss paraphrases. Short shared phrases alone are weak evidence of duplication~\cite{almeida2013}.
+
+Figure~\ref{fig:method} shows when each split entered the experiment. The training pool \(T\), development set \(E\) and test set \(R\) contained 3,542, 600 and 1,006 representatives. The held-out test set contained 876 legitimate messages and 130 spam messages. All training sizes shared the same 527 legitimate and 73 spam development messages.
+
+\begin{figure}[!htb]
+\centering\columnpdf{figures/F01-method.pdf}
+\caption{Training and evaluation. We fitted candidates on subsets of \(T\) and chose settings on \(E\). The small-set reference borrowed only the setting chosen at 2,000 messages. We locked all roles before evaluating the models once on \(R\).}
+\label{fig:method}
+\end{figure}
+
+\subsection{Nested draws and word weights}
+
+Draws 1--3 used seeds 20261120, 20261121 and 20261122. Within each class, a seeded hash of the label and normalised-text group identifier set the order. The nested prefixes of 160, 800 and 2,000 messages contained 20, 100 and 250 spam messages, respectively. All three methods used the same subsets.
+
+Each of the nine subsets supplied its own vocabulary and inverse document frequencies. We retained up to 5,000 lowercase word unigrams of at least two word characters, used raw term frequencies and kept stop words. With smoothed inverse document frequency, token \(j\) in message \(d\) has weight
+\begin{equation}
+ u_{dj}=\mathrm{tf}_{dj}\left(1+\log\frac{1+n}{1+\mathrm{df}_{j}}\right),
+ \qquad x_d=\frac{u_d}{\lVert u_d\rVert_2}\quad\text{if }\lVert u_d\rVert_2>0 .
+ \label{eq:tfidf}
+\end{equation}
+Here \(n\) counts training representatives and \(\mathrm{df}_{j}\) counts those containing \(j\). Unseen tokens contributed nothing. A message with no retained token stayed a zero vector. We applied the fitted transformation to \(E\) and, after selection, to \(R\).
+
+\subsection{Three learning rules on the same input}
+
+Multinomial naive Bayes (NB) accumulates evidence for a class across a message's word features. Let \(N_{cj}\) be the sum of the nonnegative feature weights for token \(j\) among training texts of class \(c\). With vocabulary size \(V\), smoothing \(\alpha\) and empirical training prior \(\pi_c\), its score is
+\begin{equation}
+ g_c(x)=\log \pi_c+\sum_j x_j\log
+ \frac{N_{cj}+\alpha}{\sum_k N_{ck}+\alpha V}.
+ \label{eq:nb}
+\end{equation}
+The larger score determines the label. NB adds evidence from individual tokens under a conditional independence assumption. Here the counts are fractional TF--IDF weights. Smoothing limits the influence of rare class-token combinations when few spam messages are available.
+
+Logistic regression (LR) and the linear support vector machine (SVM) instead learn a signed score \(f_i=w^\top x_i+b\), with spam coded \(y_i=+1\) and legitimate text \(y_i=-1\). Both implementations use an L2 penalty. With the synthetic intercept feature set to one, the intercept also enters the penalty~\cite{fan2008}. For training margins \(z_i=y_i f_i\), the fitted objectives have the form
+\begin{equation}
+ \frac{\lVert w\rVert_2^2+b^2}{2}+C\sum_{i=1}^{n}\ell(z_i),\qquad
+ \begin{aligned}
+ \ell_{\rm LR}(z)&=\log(1+\exp(-z)),\\
+ \ell_{\rm SVM}(z)&=\max(0,1-z)^2 .
+ \end{aligned}
+ \label{eq:linear}
+\end{equation}
+Logistic loss uses every training margin. Squared hinge loss gives zero loss to a correctly classified example once its margin reaches one, and penalises large margin violations quadratically. These differences give a reason to compare all three methods even with identical features. A larger \(C\) gives training loss more weight relative to the penalty. Changing \(n\) changes the number of loss terms even if \(C\) is held fixed.
+
+\subsection{Choosing and reusing a parameter}
+
+Using scikit-learn 1.4.2~\cite{pedregosa2011}, we tested \(\alpha=1,0.1,0.01\) for NB and \(C=0.1,1,10\) for LR and SVM, in those orders. LR used \texttt{liblinear}. All three methods used the default decision rule and no class weighting.
+
+For each draw, size and method, we fitted three candidates and took the first within \(10^{-12}\) of the best unrounded macro-F1 on \(E\), averaged over the two classes. All 81 fits qualified. The 27 selected models compare the whole procedure across sizes, including vocabulary, IDF, fitted weights and parameter choice.
+
+Each 160- or 800-message set contributed a pair. The \emph{retuned} rule used the value of \(\alpha\) or \(C\) selected on \(E\) for that set. The \emph{reused} rule took only the numerical value selected on the same \(E\) at 2,000 messages for that draw and method. Both drew from candidates fitted on the same small-set TF--IDF matrix. In nine of the 18 pairs, both rules chose the same value and hence the same fitted classifier. We locked the roles, test identities, baseline and case-selection rule before evaluating all models once on \(R\). The 27 main and 18 reference roles used 36 distinct fitted classifiers.
+
+\section{Experiments and Results}
+
+\subsection{Evaluation and the fixed-size comparison}
+
+All models faced the same family-disjoint test set. A false positive (FP) is a legitimate message blocked as spam. A false negative (FN) is a spam message delivered as legitimate. We divided FP by 876 for the false-positive rate (FPR) and FN by 130 for the false-negative rate (FNR). Macro-F1 averages \(2TP_c/(2TP_c+FP_c+FN_c)\) over the two classes \(c\). Across draws we report the unweighted mean and the observed range. The always-legitimate baseline was evaluated on the same \(R\). It had FP 0/876 and FN 130/130. Its 87.08\% accuracy concealed that every spam message reached the inbox.
+
+\begin{table}[!htb]
+\caption{Test performance at 2,000 training messages. Entries give the mean [minimum, maximum] over three draws. The baseline was evaluated once. FPR uses 876 legitimate messages and FNR uses 130 spam messages.}
+\label{tab:large}
+\centering\columnpdf{figures/T01-main.pdf}
+\end{table}
+
+At 2,000 messages (Table~\ref{tab:large}), LR and SVM blocked the same legitimate messages in each draw. The counts were two, one and zero, respectively. LR missed 14, 21 and 15 spam messages. SVM missed 12, 16 and 11, recovering two, five and four detections with no additional false positives. In draw 2, NB missed 14 spam messages to SVM's 16, but blocked three legitimate messages to SVM's one.
+
+In draw 3 all three methods blocked zero legitimate messages at this size, yet SVM missed 11 spam messages and NB missed 18. For a fixed model with zero false positives out of 876, the upper endpoint of the two-sided 95\% Wilson interval for its false-positive rate is 0.44\% under binomial sampling~\cite{wilson1927}. A comparison between models must also account for their paired decisions on the same messages.
+
+\subsection{What changes from 2,000 to 800 to 160 messages?}
+
+Figure~\ref{fig:scale} separates the class-specific rates. Comparing 2,000 with 160 messages within each draw and method gave 9 endpoint comparisons. Misses increased in all 9. False positives rose in 6 comparisons, fell in 2 and were unchanged in 1. Only missed spam moved in a common direction.
+
+\begin{figure}[!htb]
+\centering\includegraphics[width=\linewidth]{figures/F02-scale.pdf}
+\caption{False positives and misses at the three training sizes. Markers show three-draw means on a common test set and bars span the observed minimum and maximum. The two panels use different percentage scales.}
+\label{fig:scale}
+\end{figure}
+
+At 2,000, 800 and 160 training messages the first-draw SVM missed 12, 27 and 53 of the same 130 spam messages. It wrongly blocked 2, 3 and 2 of the same 876 legitimate messages. The equal endpoint counts conceal the intermediate rise. Misses could even fall at the intermediate size. On draw 1, NB missed 21 at 2,000 and 20 at 800 before missing 35 at 160.
+
+With only 20 spam examples among the 160 training messages, mean FNR was 27.18\% for NB, 40.26\% for SVM and 77.69\% for LR. Mean FPR at the same size was 0.989\%, 0.266\% and 0.038\%, respectively. LR's low false-positive count accompanied a large loss of spam detections. On draw 1 it blocked no legitimate message at 160 but missed 97 spam messages, up from 14 at 2,000.
+
+In draw 1, the 2,000-message vocabulary covered 12,572 of 14,178 test-token occurrences. The 800- and 160-message vocabularies covered 11,822 and 9,706, respectively. The number of test messages with an all-zero vector rose from four to five to eight. Lost vocabulary may contribute to missed spam, alongside changes in weights and selected settings. At 800 messages on draw 1, all three methods saw exactly the same features yet missed 20, 32 and 27 spam messages (NB, LR and SVM). Coverage alone cannot account for that difference.
+
+\subsection{What changes when the same small set is retuned?}
+
+The 18 small-set comparisons crossed three draws, two training sizes and three methods. We matched both predictions for each test message and counted newly blocked and restored legitimate messages, and newly missed and recovered spam. Table~\ref{tab:pairs} summarises the paired differences. A negative FP or FN difference means fewer errors under retuning. Table~\ref{tab:allpairs} in the appendix gives the settings and counts for every pair.
+
+\begin{table}[!htb]
+\caption{Retuned minus reused on the same small set, reported as the mean [minimum, maximum] over three draws. Reuse takes the value selected at 2,000 messages in that draw. FP and FN differences count messages among 876 legitimate and 130 spam texts, respectively.}
+\label{tab:pairs}
+\centering\columnpdf{figures/T02-adaptation.pdf}
+\end{table}
+
+On draw 1, the SVM selected \(C=1\) at 2,000 messages. On the same 160 training messages, the reused SVM had FP 0/876 and FN 74/130. The retuned SVM had FP 2/876 and FN 53/130 at a setting of 10. Retuning corrected 21 misses and introduced 2 false positives. Both models used a decision threshold of zero. The decision score for the spam message L00136 rose from \(-0.095\) to \(+0.112\), correcting a miss. The legitimate L03693 also crossed zero, from \(-0.025\) to \(+0.102\). It and L05082 were newly blocked. No spam detection was lost in that pair. Training on 2,000 messages had yielded 12 misses.
+
+On draw 2 at 800 messages, NB smoothing rose from 0.01 under reuse to 0.1 after retuning. The reused NB had FP 5/876 and FN 21/130. The retuned NB had FP 1/876 and FN 24/130. It restored 4 legitimate messages to the inbox and newly missed 3 spam messages. Macro-F1 rose by only 0.00085. Both changes ran counter to the mean differences for 800-message NB in Table~\ref{tab:pairs}.
+
+The 6 logistic regression pairs all used the same setting of 10 on the large and small sets. Both strategies agreed on every test message in all 6 pairs. Of the nine pairs across all methods that changed default labels, eight had fewer misses and one had more. All nine had a higher test macro-F1 after retuning. These test outcomes describe three draws with settings chosen on \(E\). Whether another filter would benefit remains open.
+
+\subsection{Which messages account for the errors?}
+
+The draw-2 NB and SVM at 800 messages show why matching by identity matters. Both had one false positive. NB flagged only L01645. SVM flagged only L00502. Replacing NB with SVM therefore restored one legitimate message and blocked another, despite a zero net change in false positives.
+
+\begin{table}[!htb]
+\caption{Default predictions for five prespecified case categories at 800 training messages (first draw, seed 20261120). Ham denotes a legitimate message. Token hits/total counts occurrences in the fitted vocabulary out of all token occurrences in that message.}
+\label{tab:cases}
+\centering\columnpdf{figures/T03-cases.pdf}
+\end{table}
+
+We fixed the five categories before testing (Table~\ref{tab:cases}). Within each we took the eligible message with the smallest original line number, skipping messages and families already selected. The cases cover common errors, disagreement and correct decisions in both classes.
+
+Of the 130 spam messages, 16 were missed by all three methods. The selected common miss, L00055, ends with the instruction \textquotedblleft End? Reply END [detail]\textquotedblright. The correctly detected spam L00009 makes the offer explicit with \textquotedblleft prize reward! To claim call [number].\textquotedblright{} All three also wrongly blocked L00008, a legitimate confirmation beginning \textquotedblleft As per your request\textquotedblright{} and asking the recipient to press a key. Its wording resembles an automated promotion. L00021, a question ending in \textquotedblleft his name?\textquotedblright, was correctly passed by all three. The redacted phrases suggest interpretations of the errors. The experiment did not isolate their effects.
+
+The most revealing disagreement is L00166, an actual spam message with the phrases \textquotedblleft Ur order is on the way\textquotedblright{} and \textquotedblleft download UR content.\textquotedblright{} On draw 1 the vocabulary covered 25/27 token occurrences at 2,000 messages, 24/27 at 800 and 16/27 at 160. The denominator counts occurrences, including repetitions. All three methods detected the message at 2,000. Only NB caught it at 800, even though both \emph{order} and \emph{download} remained in the shared vocabulary. At 160 neither word was retained and all three missed it. At the middle size, the fitted learning rules gave different decisions on exactly the same observed words.
+
+\subsection{Limits of the comparisons}
+
+The three training draws share the same test messages. Even the 2,000-message training sets share 1,118 to 1,140 examples pairwise. The ranges in Fig.~\ref{fig:scale} describe variation across these draws. Treating them as independent test replications would triple-count every held-out outcome. Moreover, the 130 spam representatives belong to 123 template families. Correlated errors within a family can make a single-rate interval too narrow. The observed changes are paired descriptions of these messages and fitted models.
+
+Our training-size comparison includes the process of relearning the vocabulary, the classifier and its setting. It does not estimate a causal benefit for each extra training label. The 600 development labels remain available even when there are only 160 training messages. The paired question isolates the numerical setting more closely, but only on the three prespecified candidates per method, at the default decision rule. A threshold chosen according to the cost of suppressing a legitimate text could change the trade-off. We did not measure such costs. Finally, these are older English messages from the same collection. Evaluating a filter on current campaigns, newer legitimate notifications or another language would require data from that setting.
+
+\section{Conclusion}
+
+When training fell from 2,000 to 160 messages, every method in every draw missed more spam. False positives had no common direction. At a fixed training size, retuning the first-draw SVM recovered 21 spam detections at the cost of two newly blocked legitimate messages. An NB pair showed the reverse exchange, and all six LR pairs kept every test label. These comparisons describe three overlapping training draws on one historical English corpus. Their value lies in identifying which messages changed decisions, including changes hidden by a small difference in macro-F1.
+
+\subsection*{Author Contributions}
+Xing Chunjie selected the topic, designed the study, carried out the end-to-end experiment on training size and created the presentation slides. Zhang Qi carried out the end-to-end experiment comparing retuned and reused settings on the same small training sets and improved the presentation slides. Both authors reviewed the relevant literature, checked the data splits and evaluation protocol, brought the experimental results together, and discussed the error trade-offs and limitations to reach the project conclusions.
+
+\clearpage
+\bibliographystyle{splncs04}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section*{Appendix}
+\subsection*{Per-draw outcomes for all small-set pairs}
+Table~\ref{tab:allpairs} gives the two settings and both error counts for each of the 18 comparisons. A setting is $\alpha$ for NB and $C$ for LR or SVM. Each entry reads from the reused setting to the retuned setting on the same small training set. FP is out of 876 legitimate messages, FN out of 130 spam messages. In these pairs the changes within each true class went in at most one direction. The change in that column therefore gives the number of individual mistakes corrected or introduced for the class.
+
+\begin{table}[htbp]
+\caption{Parameter choices and paired errors. Draws 1--3 use seeds 20261120, 20261121 and 20261122, respectively.}
+\label{tab:allpairs}
+\centering
+\begin{tabular}{rrlrrr}
+\toprule
+Draw & Size & Method & Setting & FP & FN\\
+\midrule
+1 & 160 & NB  & $0.1\to0.01$ & $1\to4$ & $53\to35$\\
+  &     & LR  & $10\to10$ & $0\to0$ & $97\to97$\\
+  &     & SVM & $1\to10$ & $0\to2$ & $74\to53$\\
+  & 800 & NB  & $0.1\to0.01$ & $2\to5$ & $26\to20$\\
+  &     & LR  & $10\to10$ & $3\to3$ & $32\to32$\\
+  &     & SVM & $1\to1$ & $3\to3$ & $27\to27$\\
+\midrule
+2 & 160 & NB  & $0.01\to0.01$ & $7\to7$ & $38\to38$\\
+  &     & LR  & $10\to10$ & $0\to0$ & $106\to106$\\
+  &     & SVM & $1\to10$ & $0\to2$ & $77\to57$\\
+  & 800 & NB  & $0.01\to0.1$ & $5\to1$ & $21\to24$\\
+  &     & LR  & $10\to10$ & $0\to0$ & $31\to31$\\
+  &     & SVM & $1\to1$ & $1\to1$ & $22\to22$\\
+\midrule
+3 & 160 & NB  & $0.1\to0.01$ & $4\to15$ & $53\to33$\\
+  &     & LR  & $10\to10$ & $1\to1$ & $100\to100$\\
+  &     & SVM & $1\to10$ & $3\to3$ & $77\to47$\\
+  & 800 & NB  & $0.1\to0.01$ & $0\to6$ & $27\to19$\\
+  &     & LR  & $10\to10$ & $0\to0$ & $27\to27$\\
+  &     & SVM & $1\to10$ & $0\to2$ & $17\to13$\\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}

@@ -1,0 +1,7 @@
+# Runtime recorded for sms-formal-001, Python 3.12.4 (64 bit).
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.4.2
+joblib==1.4.2
+threadpoolctl==2.2.0
+pandas==2.2.2
